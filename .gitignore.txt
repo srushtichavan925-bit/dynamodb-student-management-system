@@ -1,0 +1,16 @@
+
+# AWS credentials and configuration
+.aws/
+.env
+.env.*
+!.env.example
+
+# Secret and key files
+*credentials*.csv
+*access-key*.csv
+*.pem
+*.key
+
+# Python cache
+__pycache__/
+*.pyc

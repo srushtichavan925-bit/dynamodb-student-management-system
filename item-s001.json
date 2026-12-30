@@ -1,0 +1,8 @@
+
+{
+  "studentId": {"S": "S001"},
+  "fullName": {"S": "Asha Patil"},
+  "department": {"S": "CS"},
+  "semester": {"N": "2"},
+  "email": {"S": "asha@example.com"}
+}

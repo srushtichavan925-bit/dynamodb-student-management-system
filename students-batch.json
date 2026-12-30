@@ -1,0 +1,27 @@
+
+{
+  "Students": [
+    {
+      "PutRequest": {
+        "Item": {
+          "studentId": {"S": "S002"},
+          "fullName": {"S": "Rahul Deshmukh"},
+          "department": {"S": "CS"},
+          "semester": {"N": "3"},
+          "email": {"S": "rahul@example.com"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "studentId": {"S": "S003"},
+          "fullName": {"S": "Neha Kulkarni"},
+          "department": {"S": "ME"},
+          "semester": {"N": "1"},
+          "email": {"S": "neha@example.com"}
+        }
+      }
+    }
+  ]
+}
